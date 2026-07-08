@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is the company's annual leave request process?",
+    "answer": "According to the employee handbook, you need to submit a request on the internal system 3 working days in advance for a leave of less than 3 days, and 1 week in advance for a leave of 3 days or more. Your direct manager will approve.",
+    "context": "From HR_Handbook_2024.pdf"
+  },
+  {
+    "question": "What expenses does the company cover for remote work (WFH)?",
+    "answer": "The company provides an internet allowance of 500,000 VND/month and provides a secondary monitor if the employee registers for one.",
+    "context": "From WFH_Policy_Q1.pdf"
+  }
+]

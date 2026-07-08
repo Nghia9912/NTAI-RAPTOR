@@ -1,0 +1,12 @@
+llama-index-core
+llama-index-readers-file
+llama-index-vector-stores-qdrant
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-llms-groq
+qdrant-client
+ragas
+pandas
+pytest
+python-dotenv
+sentence-transformers
